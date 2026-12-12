@@ -1,648 +1,431 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>TurnXCel - Advance XML to Excel Converter</title>
-    <meta property="og:title" content="Youthful Verifiable Human" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta charset="utf-8" />
-    <meta property="twitter:card" content="summary_large_image" />
-
-    <style data-tag="reset-style-sheet">
-      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}input {  padding: 2px 4px;}img {  display: block;}html { scroll-behavior: smooth  }
-    </style>
-    <style data-tag="default-style-sheet">
-      html {
-        font-family: Inter;
-        font-size: 16px;
-      }
-
-      body {
-        font-weight: 400;
-        font-style:normal;
-        text-decoration: none;
-        text-transform: none;
-        letter-spacing: normal;
-        line-height: 1.15;
-        color: var(--dl-color-gray-black);
-        background-color: var(--dl-color-gray-white);
-
-      }
-    </style>
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/animate.css@4.1.1/animate.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200;300;400;500;600;700;800&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TurnXCel – Advanced XML to Excel Converter</title>
+    <meta name="description" content="Convert any XML file to Excel with unique identifiers, exact XPaths and accurate values. Your data is never stored." />
+    <meta name="theme-color" content="#0b0d14" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310b981'/%3E%3Cpath d='M18 20h12l2 4 2-4h12L38 32l8 12H34l-2-4-2 4H18l8-12z' fill='white'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap"
     />
     <style>
-      @keyframes fade-in-left {
-        0% {
-          opacity: 0;
-          transform: translateX(-20px);
-        }
-        100% {
-          opacity: 1;
-          transform: translateX(0);
-        }
+      :root {
+        --bg: #0a0c12;
+        --surface: rgba(255, 255, 255, 0.04);
+        --surface-2: rgba(255, 255, 255, 0.07);
+        --border: rgba(255, 255, 255, 0.09);
+        --text: #f1f3f9;
+        --muted: #98a0b3;
+        --accent: #10b981;
+        --accent-2: #22d3ee;
+        --violet: #8b5cf6;
+        --radius: 20px;
+        --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
+        --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+        --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      }
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html { scroll-behavior: smooth; }
+      body {
+        font-family: var(--body);
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+        min-height: 100vh;
+      }
+      a { color: inherit; text-decoration: none; }
+
+      /* ---------- ambient background ---------- */
+      .bg { position: fixed; inset: 0; z-index: -1; overflow: hidden; }
+      .bg::before {
+        content: "";
+        position: absolute; inset: 0;
+        background-image:
+          linear-gradient(var(--border) 1px, transparent 1px),
+          linear-gradient(90deg, var(--border) 1px, transparent 1px);
+        background-size: 64px 64px;
+        mask-image: radial-gradient(ellipse 70% 55% at 50% 0%, #000 20%, transparent 75%);
+        -webkit-mask-image: radial-gradient(ellipse 70% 55% at 50% 0%, #000 20%, transparent 75%);
+        opacity: 0.55;
+      }
+      .orb { position: absolute; border-radius: 50%; filter: blur(110px); opacity: 0.35; animation: float 18s ease-in-out infinite; }
+      .orb.a { width: 520px; height: 520px; background: var(--accent); top: -180px; left: -120px; }
+      .orb.b { width: 460px; height: 460px; background: var(--violet); top: 120px; right: -160px; animation-delay: -6s; opacity: 0.28; }
+      .orb.c { width: 380px; height: 380px; background: var(--accent-2); bottom: -160px; left: 35%; animation-delay: -11s; opacity: 0.18; }
+      @keyframes float { 50% { transform: translate(40px, 30px) scale(1.08); } }
+
+      .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+
+      /* ---------- nav ---------- */
+      header.nav {
+        position: sticky; top: 14px; z-index: 20;
+        margin: 14px auto 0;
+        width: min(1120px, 100% - 40px);
+        display: flex; align-items: center; justify-content: space-between;
+        padding: 12px 14px 12px 20px;
+        background: rgba(14, 17, 26, 0.7);
+        backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+      }
+      .logo { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; }
+      .logo-mark {
+        width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center;
+        background: linear-gradient(135deg, var(--accent), var(--accent-2));
+        box-shadow: 0 6px 20px -4px rgba(16, 185, 129, 0.6);
+      }
+      .logo-mark svg { width: 17px; height: 17px; }
+      .logo b { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 700; }
+      .nav-links { display: flex; gap: 6px; }
+      .nav-links a { padding: 8px 16px; border-radius: 999px; color: var(--muted); font-size: 0.92rem; font-weight: 500; transition: 0.2s; }
+      .nav-links a:hover { color: var(--text); background: var(--surface-2); }
+      .nav-cta { padding: 9px 18px; border-radius: 999px; background: var(--text); color: #0a0c12; font-weight: 600; font-size: 0.9rem; transition: 0.2s; }
+      .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 24px -8px rgba(255,255,255,0.5); }
+
+      /* ---------- hero ---------- */
+      .hero { text-align: center; padding: 96px 0 40px; }
+      .pill {
+        display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px 6px 8px;
+        border: 1px solid var(--border); background: var(--surface); border-radius: 999px;
+        color: var(--muted); font-size: 0.82rem; font-weight: 500;
+      }
+      .pill i { font-style: normal; background: rgba(16,185,129,0.15); color: var(--accent); padding: 2px 9px; border-radius: 999px; font-weight: 600; font-size: 0.74rem; }
+      h1.title {
+        margin: 26px auto 18px; max-width: 14ch;
+        font-family: var(--display); font-weight: 800; letter-spacing: -0.045em;
+        font-size: clamp(2.8rem, 7.5vw, 5.4rem); line-height: 1;
+      }
+      h1.title span { background: linear-gradient(100deg, var(--accent) 0%, var(--accent-2) 50%, var(--violet) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+      .lead { max-width: 560px; margin: 0 auto; color: var(--muted); font-size: 1.1rem; }
+
+      /* ---------- converter card ---------- */
+      .converter {
+        position: relative; margin: 48px auto 0; max-width: 640px; padding: 10px;
+        border-radius: 28px; background: linear-gradient(160deg, rgba(255,255,255,0.12), rgba(255,255,255,0.02));
+        box-shadow: 0 40px 100px -30px rgba(16,185,129,0.35), 0 0 0 1px var(--border);
+      }
+      .converter-inner { background: rgba(12, 15, 23, 0.92); border-radius: 20px; padding: 18px; }
+      .dropzone {
+        display: flex; flex-direction: column; align-items: center; gap: 6px;
+        padding: 42px 20px; border: 1.5px dashed rgba(255,255,255,0.18); border-radius: 16px;
+        cursor: pointer; transition: 0.25s; text-align: center;
+        background: radial-gradient(ellipse at 50% 0%, rgba(16,185,129,0.08), transparent 70%);
+      }
+      .dropzone:hover, .dropzone.drag { border-color: var(--accent); background: radial-gradient(ellipse at 50% 0%, rgba(16,185,129,0.18), transparent 70%); transform: translateY(-2px); }
+      .dropzone.has-file { border-style: solid; border-color: rgba(16,185,129,0.6); }
+      .dz-icon { width: 58px; height: 58px; border-radius: 16px; display: grid; place-items: center; background: var(--surface-2); border: 1px solid var(--border); margin-bottom: 10px; color: var(--accent); transition: 0.25s; }
+      .dropzone:hover .dz-icon { transform: scale(1.08) rotate(-4deg); }
+      .dz-icon svg { width: 28px; height: 28px; }
+      .dz-title { font-family: var(--display); font-weight: 600; font-size: 1.2rem; }
+      .dz-title u { text-decoration: none; color: var(--accent); }
+      .dz-hint { color: var(--muted); font-size: 0.88rem; }
+      .file-chip {
+        display: none; align-items: center; gap: 10px; margin-top: 12px; padding: 8px 14px;
+        border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border);
+        font-family: var(--mono); font-size: 0.82rem; max-width: 100%;
+      }
+      .file-chip.show { display: inline-flex; }
+      .file-chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 300px; }
+      .file-chip em { font-style: normal; color: var(--muted); }
+
+      .btn-convert {
+        margin-top: 14px; width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px;
+        padding: 16px 24px; border-radius: 14px; border: 0; cursor: pointer;
+        font-family: var(--display); font-weight: 700; font-size: 1.05rem; color: #04130d;
+        background: linear-gradient(100deg, var(--accent), var(--accent-2));
+        box-shadow: 0 14px 34px -12px rgba(16,185,129,0.7);
+        transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+      }
+      .btn-convert:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 20px 40px -12px rgba(16,185,129,0.85); }
+      .btn-convert:disabled { filter: grayscale(0.7) brightness(0.55); cursor: not-allowed; box-shadow: none; }
+      .btn-convert svg { width: 20px; height: 20px; }
+      .spinner { width: 18px; height: 18px; border-radius: 50%; border: 2.5px solid rgba(4,19,13,0.3); border-top-color: #04130d; animation: spin 0.7s linear infinite; display: none; }
+      .loading .spinner { display: block; }
+      .loading .btn-arrow { display: none; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+
+      .meta { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; margin-top: 18px; color: var(--muted); font-size: 0.85rem; }
+      .meta span { display: inline-flex; align-items: center; gap: 7px; }
+      .meta svg { width: 15px; height: 15px; color: var(--accent); }
+
+      /* ---------- sections ---------- */
+      section { padding: 100px 0 0; }
+      .eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.76rem; font-weight: 600; color: var(--accent); }
+      h2.section-title { font-family: var(--display); font-weight: 700; font-size: clamp(2rem, 4.5vw, 3rem); letter-spacing: -0.035em; line-height: 1.1; margin-top: 12px; }
+      .section-head { text-align: center; max-width: 620px; margin: 0 auto 48px; }
+      .section-head p { color: var(--muted); margin-top: 14px; }
+
+      .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      .card {
+        position: relative; padding: 30px 28px; border-radius: var(--radius);
+        background: var(--surface); border: 1px solid var(--border); overflow: hidden;
+        transition: transform 0.3s, border-color 0.3s, background 0.3s;
+      }
+      .card::before { content: ""; position: absolute; inset: 0; background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 0%), rgba(16,185,129,0.14), transparent 45%); opacity: 0; transition: opacity 0.3s; }
+      .card:hover { transform: translateY(-5px); border-color: rgba(16,185,129,0.4); background: var(--surface-2); }
+      .card:hover::before { opacity: 1; }
+      .card > * { position: relative; }
+      .card-icon { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 20px; background: linear-gradient(135deg, rgba(16,185,129,0.2), rgba(34,211,238,0.12)); border: 1px solid rgba(16,185,129,0.3); color: var(--accent); }
+      .card-icon svg { width: 24px; height: 24px; }
+      .card h3 { font-family: var(--display); font-size: 1.2rem; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 8px; }
+      .card p { color: var(--muted); font-size: 0.95rem; }
+
+      /* ---------- how it works ---------- */
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: s; }
+      .step { padding: 8px 4px; }
+      .step-num { font-family: var(--mono); font-size: 0.8rem; color: var(--accent); border: 1px solid rgba(16,185,129,0.4); background: rgba(16,185,129,0.08); display: inline-block; padding: 3px 12px; border-radius: 999px; margin-bottom: 14px; }
+      .step h3 { font-family: var(--display); font-size: 1.15rem; margin-bottom: 6px; }
+      .step p { color: var(--muted); font-size: 0.93rem; }
+
+      /* ---------- privacy ---------- */
+      .privacy {
+        position: relative; overflow: hidden; display: flex; align-items: center; gap: 36px;
+        padding: 52px 48px; border-radius: 28px; border: 1px solid rgba(16,185,129,0.3);
+        background: linear-gradient(135deg, rgba(16,185,129,0.14), rgba(139,92,246,0.1) 70%, rgba(255,255,255,0.02));
+      }
+      .privacy::after { content: ""; position: absolute; width: 360px; height: 360px; right: -80px; top: -120px; border-radius: 50%; background: radial-gradient(circle, rgba(34,211,238,0.25), transparent 70%); pointer-events: none; }
+      .shield { flex: none; width: 92px; height: 92px; border-radius: 26px; display: grid; place-items: center; background: linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 20px 50px -14px rgba(16,185,129,0.7); color: #04130d; }
+      .shield svg { width: 46px; height: 46px; }
+      .privacy h2 { font-family: var(--display); font-size: clamp(1.6rem, 3.4vw, 2.3rem); letter-spacing: -0.03em; line-height: 1.15; }
+      .privacy p { color: var(--muted); margin-top: 10px; max-width: 52ch; }
+      .privacy strong { color: var(--text); font-weight: 600; }
+
+      /* ---------- footer ---------- */
+      footer { margin-top: 110px; border-top: 1px solid var(--border); padding: 34px 0 44px; }
+      .foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; color: var(--muted); font-size: 0.88rem; }
+
+      /* ---------- reveal ---------- */
+      .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(.2,.7,.2,1); }
+      .reveal.in { opacity: 1; transform: none; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+        .reveal { opacity: 1; transform: none; }
+      }
+
+      /* ---------- responsive ---------- */
+      @media (max-width: 860px) {
+        .cards, .steps { grid-template-columns: 1fr; }
+        .privacy { flex-direction: column; text-align: center; padding: 40px 26px; }
+        .privacy p { margin-inline: auto; }
+        .nav-links { display: none; }
+        .hero { padding-top: 64px; }
       }
     </style>
   </head>
   <body>
-    <link rel="stylesheet" href="./style.css" />
-    <div>
-      <link href="./index.css" rel="stylesheet" />
+    <div class="bg" aria-hidden="true">
+      <div class="orb a"></div><div class="orb b"></div><div class="orb c"></div>
+    </div>
 
-      <div class="home-container">
-        <div class="home-header">
-          <header
-            data-thq="thq-navbar"
-            class="navbarContainer home-navbar-interactive"
-          >
-            <span class="logo">TurnXCel</span>
-            <div data-thq="thq-navbar-nav" class="home-desktop-menu"></div>
-            <div data-thq="thq-burger-menu" class="home-burger-menu">
-              <svg viewBox="0 0 1024 1024" class="home-icon socialIcons">
-                <path
-                  d="M128 554.667h768c23.552 0 42.667-19.115 42.667-42.667s-19.115-42.667-42.667-42.667h-768c-23.552 0-42.667 19.115-42.667 42.667s19.115 42.667 42.667 42.667zM128 298.667h768c23.552 0 42.667-19.115 42.667-42.667s-19.115-42.667-42.667-42.667h-768c-23.552 0-42.667 19.115-42.667 42.667s19.115 42.667 42.667 42.667zM128 810.667h768c23.552 0 42.667-19.115 42.667-42.667s-19.115-42.667-42.667-42.667h-768c-23.552 0-42.667 19.115-42.667 42.667s19.115 42.667 42.667 42.667z"
-                ></path>
-              </svg>
-            </div>
-            <div
-              data-thq="thq-mobile-menu"
-              class="home-mobile-menu1 mobileMenu"
-            >
-              <div class="home-nav">
-                <div class="home-top">
-                  <span class="logo">TurnXCel</span>
-                  <div data-thq="thq-close-menu" class="home-close-menu">
-                    <svg
-                      viewBox="0 0 1024 1024"
-                      class="home-icon02 socialIcons"
-                    >
-                      <path
-                        d="M810 274l-238 238 238 238-60 60-238-238-238 238-60-60 238-238-238-238 60-60 238 238 238-238z"
-                      ></path>
-                    </svg>
-                  </div>
-                </div>
-                <nav class="home-links">
-                  <span class="home-nav12 bodySmall">Home</span>
-                  <span class="home-nav22 bodySmall">Convert</span>
-                  <span class="home-nav32 bodySmall">Support</span>
-                </nav>
-                <div class="home-buttons">
-                  <button class="buttonFlat">Login</button>
-                  <button class="buttonFilled">Register</button>
-                </div>
-              </div>
-              <div>
-                <svg
-                  viewBox="0 0 950.8571428571428 1024"
-                  class="home-icon04 socialIcons"
-                >
-                  <path
-                    d="M925.714 233.143c-25.143 36.571-56.571 69.143-92.571 95.429 0.571 8 0.571 16 0.571 24 0 244-185.714 525.143-525.143 525.143-104.571 0-201.714-30.286-283.429-82.857 14.857 1.714 29.143 2.286 44.571 2.286 86.286 0 165.714-29.143 229.143-78.857-81.143-1.714-149.143-54.857-172.571-128 11.429 1.714 22.857 2.857 34.857 2.857 16.571 0 33.143-2.286 48.571-6.286-84.571-17.143-148-91.429-148-181.143v-2.286c24.571 13.714 53.143 22.286 83.429 23.429-49.714-33.143-82.286-89.714-82.286-153.714 0-34.286 9.143-65.714 25.143-93.143 90.857 112 227.429 185.143 380.571 193.143-2.857-13.714-4.571-28-4.571-42.286 0-101.714 82.286-184.571 184.571-184.571 53.143 0 101.143 22.286 134.857 58.286 41.714-8 81.714-23.429 117.143-44.571-13.714 42.857-42.857 78.857-81.143 101.714 37.143-4 73.143-14.286 106.286-28.571z"
-                  ></path></svg
-                ><svg
-                  viewBox="0 0 877.7142857142857 1024"
-                  class="home-icon06 socialIcons"
-                >
-                  <path
-                    d="M585.143 512c0-80.571-65.714-146.286-146.286-146.286s-146.286 65.714-146.286 146.286 65.714 146.286 146.286 146.286 146.286-65.714 146.286-146.286zM664 512c0 124.571-100.571 225.143-225.143 225.143s-225.143-100.571-225.143-225.143 100.571-225.143 225.143-225.143 225.143 100.571 225.143 225.143zM725.714 277.714c0 29.143-23.429 52.571-52.571 52.571s-52.571-23.429-52.571-52.571 23.429-52.571 52.571-52.571 52.571 23.429 52.571 52.571zM438.857 152c-64 0-201.143-5.143-258.857 17.714-20 8-34.857 17.714-50.286 33.143s-25.143 30.286-33.143 50.286c-22.857 57.714-17.714 194.857-17.714 258.857s-5.143 201.143 17.714 258.857c8 20 17.714 34.857 33.143 50.286s30.286 25.143 50.286 33.143c57.714 22.857 194.857 17.714 258.857 17.714s201.143 5.143 258.857-17.714c20-8 34.857-17.714 50.286-33.143s25.143-30.286 33.143-50.286c22.857-57.714 17.714-194.857 17.714-258.857s5.143-201.143-17.714-258.857c-8-20-17.714-34.857-33.143-50.286s-30.286-25.143-50.286-33.143c-57.714-22.857-194.857-17.714-258.857-17.714zM877.714 512c0 60.571 0.571 120.571-2.857 181.143-3.429 70.286-19.429 132.571-70.857 184s-113.714 67.429-184 70.857c-60.571 3.429-120.571 2.857-181.143 2.857s-120.571 0.571-181.143-2.857c-70.286-3.429-132.571-19.429-184-70.857s-67.429-113.714-70.857-184c-3.429-60.571-2.857-120.571-2.857-181.143s-0.571-120.571 2.857-181.143c3.429-70.286 19.429-132.571 70.857-184s113.714-67.429 184-70.857c60.571-3.429 120.571-2.857 181.143-2.857s120.571-0.571 181.143 2.857c70.286 3.429 132.571 19.429 184 70.857s67.429 113.714 70.857 184c3.429 60.571 2.857 120.571 2.857 181.143z"
-                  ></path></svg
-                ><svg
-                  viewBox="0 0 602.2582857142856 1024"
-                  class="home-icon08 socialIcons"
-                >
-                  <path
-                    d="M548 6.857v150.857h-89.714c-70.286 0-83.429 33.714-83.429 82.286v108h167.429l-22.286 169.143h-145.143v433.714h-174.857v-433.714h-145.714v-169.143h145.714v-124.571c0-144.571 88.571-223.429 217.714-223.429 61.714 0 114.857 4.571 130.286 6.857z"
-                  ></path>
-                </svg>
-              </div>
-            </div>
-          </header>
-        </div>
-        <div class="home-hero">
-          <div class="home-hero1 heroContainer">
-            <div class="home-container1">
-              <h1 class="home-hero-heading heading1">Advanced XML Converter</h1>
-              <h1 class="home-hero-heading1">Convert any XML file to Excel</h1>
-            </div>
-            <div class="home-container2">
-              <form action="/upload" method="post" enctype="multipart/form-data">
-                <label for="file-upload" class="home-hero-button2 buttonFlat">Browse File</label>
-                <input id="file-upload" type="file" name="file" accept=".xml" style="display: none;">
-                <button class="home-hero-button1 buttonFilled">
-                  Convert to Excel
+    <header class="nav">
+      <a href="#top" class="logo" aria-label="TurnXCel home">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#04130d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </span>
+        <span>Turn<b>XCel</b></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#top">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+      <a href="#top" class="nav-cta">Convert now</a>
+    </header>
+
+    <main id="top">
+      <div class="wrap">
+        <!-- Hero + converter -->
+        <div class="hero">
+          <span class="pill"><i>Free</i> No sign-up. No storage. Just results.</span>
+          <h1 class="title">Turn any XML into <span>Excel</span></h1>
+          <p class="lead">
+            Upload an XML file and get a clean spreadsheet with every parameter, its
+            XPath and its value — in seconds.
+          </p>
+
+          <div class="converter reveal">
+            <div class="converter-inner">
+              <form id="convert-form" action="/upload" method="post" enctype="multipart/form-data">
+                <label for="file-upload" class="dropzone" id="dropzone">
+                  <span class="dz-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 17v-6"/><path d="M9.5 13.5L12 11l2.5 2.5"/></svg>
+                  </span>
+                  <span class="dz-title" id="dz-title">Drop your XML here or <u>browse</u></span>
+                  <span class="dz-hint">Accepts .xml files only</span>
+                  <span class="file-chip" id="file-chip"><span id="file-name"></span><em id="file-size"></em></span>
+                </label>
+                <input id="file-upload" type="file" name="file" accept=".xml" hidden />
+
+                <button type="submit" class="btn-convert" id="convert-btn" disabled>
+                  <span class="spinner"></span>
+                  <span id="btn-label">Convert to Excel</span>
+                  <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 </button>
               </form>
             </div>
-            <span class="home-text bodySmall">Upload .xml file only</span>
-            <span class="home-text1 bodySmall">You'll get a .xlsx file</span>
+          </div>
+
+          <div class="meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Upload .xml file only</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>You'll get a .xlsx file</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Nothing is stored</span>
           </div>
         </div>
-        <div class="home-banner bannerContainer">
-          <h1 class="home-banner-heading">What you'll get</h1>
-          <button class="home-hero-button21 buttonFlat">
-            Get the unique attribute Identifier of every parameter if available
-          </button>
-          <button class="home-hero-button22 buttonFlat">
-            Get Exact Xpath of every parameter present in the XML file
-          </button>
-          <button class="home-hero-button23 buttonFlat">
-            Get accurate value of every parameter
-          </button>
-        </div>
-        <div class="home-features">
-          <div class="featuresContainer">
-            <div class="home-features1">
-              <div class="home-container3">
-                <h2 class="home-features-heading heading2">
-                  I care about your Data Safety
-                </h2>
-                <h2 class="home-features-heading1 heading2">
-                  Your uploaded data is not stored anywhere !!
-                </h2>
-              </div>
+
+        <!-- Features -->
+        <section id="features">
+          <div class="section-head reveal">
+            <span class="eyebrow">What you'll get</span>
+            <h2 class="section-title">Every detail, neatly organised</h2>
+            <p>The output spreadsheet is built to be searched, filtered and shared right away.</p>
+          </div>
+          <div class="cards">
+            <article class="card reveal">
+              <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg></div>
+              <h3>Unique identifiers</h3>
+              <p>Get the unique attribute identifier of every parameter, whenever one is available.</p>
+            </article>
+            <article class="card reveal">
+              <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6L3 12l5 6"/><path d="M16 6l5 6-5 6"/><path d="M14 4l-4 16"/></svg></div>
+              <h3>Exact XPath</h3>
+              <p>Get the exact XPath of every parameter present in your XML file.</p>
+            </article>
+            <article class="card reveal">
+              <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg></div>
+              <h3>Accurate values</h3>
+              <p>Get the accurate value of every parameter, mapped straight into its own cell.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- How it works -->
+        <section id="how">
+          <div class="section-head reveal">
+            <span class="eyebrow">How it works</span>
+            <h2 class="section-title">Three steps. That's it.</h2>
+          </div>
+          <div class="steps">
+            <div class="step reveal"><span class="step-num">01</span><h3>Upload</h3><p>Drop in your .xml file or browse for it on your device.</p></div>
+            <div class="step reveal"><span class="step-num">02</span><h3>Convert</h3><p>Hit “Convert to Excel” and we parse every parameter instantly.</p></div>
+            <div class="step reveal"><span class="step-num">03</span><h3>Download</h3><p>Your ready-to-use .xlsx file downloads automatically.</p></div>
+          </div>
+        </section>
+
+        <!-- Privacy -->
+        <section id="privacy">
+          <div class="privacy reveal">
+            <div class="shield">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8.3-8 9-4.8-.7-8-4.5-8-9V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>
+            </div>
+            <div>
+              <h2>I care about your data safety</h2>
+              <p><strong>Your uploaded data is not stored anywhere.</strong> Files are processed on the fly and the result is handed straight back to you.</p>
             </div>
           </div>
-        </div>
-        <div class="home-footer">
-          <footer class="home-footer1 footerContainer">
-            <div class="home-container4">
-              <span class="logo">TurnXCel</span>
-            </div>
-            <div class="home-separator"></div>
-            <div class="home-container5">
-              <span class="bodySmall home-text2">
-                © 2024 TurnXCel, All Rights Reserved.
-                Created for learning and fun by Aniket Jain.
-              </span>
-            </div>
-          </footer>
-        </div>
+        </section>
       </div>
-    </div>
-    <script
-      data-section-id="navbar"
-      src="https://unpkg.com/@teleporthq/teleport-custom-scripts"
-    ></script>
+    </main>
+
+    <footer>
+      <div class="wrap foot">
+        <a href="#top" class="logo">
+          <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#04130d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5L5 19"/></svg></span>
+          <span>Turn<b>XCel</b></span>
+        </a>
+        <span>© 2024 TurnXCel, All Rights Reserved. Created for learning and fun by Aniket Jain.</span>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var input = document.getElementById("file-upload");
+        var zone = document.getElementById("dropzone");
+        var form = document.getElementById("convert-form");
+        var btn = document.getElementById("convert-btn");
+        var label = document.getElementById("btn-label");
+        var chip = document.getElementById("file-chip");
+        var nameEl = document.getElementById("file-name");
+        var sizeEl = document.getElementById("file-size");
+        var title = document.getElementById("dz-title");
+
+        function fmt(b) {
+          return b < 1024 ? b + " B" : b < 1048576 ? (b / 1024).toFixed(1) + " KB" : (b / 1048576).toFixed(1) + " MB";
+        }
+        function sync() {
+          var f = input.files && input.files[0];
+          btn.disabled = !f;
+          zone.classList.toggle("has-file", !!f);
+          chip.classList.toggle("show", !!f);
+          if (f) {
+            nameEl.textContent = f.name;
+            sizeEl.textContent = fmt(f.size);
+            title.textContent = "File ready — click to change";
+          } else {
+            title.innerHTML = "Drop your XML here or <u>browse</u>";
+          }
+        }
+        input.addEventListener("change", sync);
+
+        ["dragenter", "dragover"].forEach(function (ev) {
+          zone.addEventListener(ev, function (e) { e.preventDefault(); zone.classList.add("drag"); });
+        });
+        ["dragleave", "drop"].forEach(function (ev) {
+          zone.addEventListener(ev, function (e) { e.preventDefault(); zone.classList.remove("drag"); });
+        });
+        zone.addEventListener("drop", function (e) {
+          var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+          if (!f) return;
+          if (!/\.xml$/i.test(f.name)) { title.textContent = "Please choose a .xml file"; return; }
+          var dt = new DataTransfer();
+          dt.items.add(f);
+          input.files = dt.files;
+          sync();
+        });
+
+        // The form still submits natively to /upload; the response is a file download,
+        // so the page stays put. We only show a brief loading state.
+        form.addEventListener("submit", function () {
+          if (!input.files.length) return;
+          btn.classList.add("loading");
+          label.textContent = "Converting…";
+          btn.disabled = true;
+          setTimeout(function () {
+            btn.classList.remove("loading");
+            label.textContent = "Convert to Excel";
+            btn.disabled = !input.files.length;
+          }, 3500);
+        });
+
+        // Scroll reveal
+        var els = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+            });
+          }, { threshold: 0.12 });
+          els.forEach(function (el, i) { el.style.transitionDelay = (i % 3) * 90 + "ms"; io.observe(el); });
+        } else {
+          els.forEach(function (el) { el.classList.add("in"); });
+        }
+
+        // Card spotlight
+        document.querySelectorAll(".card").forEach(function (c) {
+          c.addEventListener("pointermove", function (e) {
+            var r = c.getBoundingClientRect();
+            c.style.setProperty("--mx", e.clientX - r.left + "px");
+            c.style.setProperty("--my", e.clientY - r.top + "px");
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
